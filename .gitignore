@@ -1,0 +1,36 @@
+# Virtual Environment
+env/
+venv/
+ENV/
+.venv/
+
+# Model files
+best_model.h5
+*.h5
+
+# Feature files
+features.pkl
+*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (optional - uncomment if you want to exclude images)
+# data/Images/
